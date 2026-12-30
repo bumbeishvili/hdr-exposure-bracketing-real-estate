@@ -45,7 +45,7 @@ npm run fixtures:exif                          # re-record exiftool reference va
 
 ## What it does
 
-Every stage runs locally in a Web Worker; nothing is uploaded.
+Every stage runs locally in a Web Worker, and the photos are not uploaded. Google Analytics counts the visits to the page.
 
 | Stage | What happens | Code |
 | --- | --- | --- |
